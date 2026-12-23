@@ -1,0 +1,22 @@
+{
+  "_comment": "Example with made-up values. The real participants_private.json is not published.",
+  "id_corrections": [
+    {
+      "end_date": "2000-01-01 00:00:00",
+      "correct_id": "A01"
+    }
+  ],
+  "duplicate_rows": [],
+  "prior_diagnosis": {
+    "A01": "no"
+  },
+  "excluded_participants": [
+    "A02"
+  ],
+  "missing_task_files": [
+    "A03"
+  ],
+  "no_headphones": [
+    "A04"
+  ]
+}
